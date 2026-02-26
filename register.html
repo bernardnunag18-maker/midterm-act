@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Enrollment Form</title>
+</head>
+<body bgcolor="#dbeeff">
+
+<div align="center">
+    <!-- Logo at the top -->
+    <img src="imgs/2367d34e-c10d-4e04-a5d3-4f86e86c26fb.jpg" width="100" alt="CCST Logo"><br><br>
+
+    <h2 style="color:blue;">Online Enrollment Form</h2>
+
+    <form>
+
+    <table border="0" cellpadding="5">
+
+    <tr>
+        <td>First Name*</td>
+        <td>Middle Name</td>
+        <td>Last Name*</td>
+    </tr>
+    <tr>
+        <td><input type="text" name="firstname" required></td>
+        <td><input type="text" name="middlename"></td>
+        <td><input type="text" name="lastname" required></td>
+    </tr>
+
+    <tr>
+        <td>Birthday*</td>
+        <td>Birthplace*</td>
+        <td>Age*</td>
+    </tr>
+    <tr>
+        <td><input type="date" name="birthday" required></td>
+        <td><input type="text" name="birthplace" required></td>
+        <td><input type="number" name="age" required></td>
+    </tr>
+
+    <tr>
+        <td>Year Level*</td>
+        <td>Course*</td>
+        <td>Citizenship*</td>
+    </tr>
+    <tr>
+        <td>
+            <select name="yearlevel">
+                <option>Select Year Level</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+        </td>
+        <td>
+            <select name="course">
+                <option>Select Course</option>
+                <option>ACT</option>
+                <option>BSOA</option>
+                <option>ENTREP</option>
+                <option>HM</option>
+                <option>CT</option>
+            </select>
+        </td>
+        <td><input type="text" name="citizenship" value="Filipino"></td>
+    </tr>
+
+    <tr>
+        <td>Sex*</td>
+        <td>Civil Status*</td>
+        <td>Region*</td>
+    </tr>
+    <tr>
+        <td>
+            <input type="radio" name="sex"> Male
+            <input type="radio" name="sex"> Female
+        </td>
+        <td>
+            <select name="civilstatus">
+                <option>Single</option>
+                <option>Married</option>
+            </select>
+        </td>
+        <td><input type="text" name="region"></td>
+    </tr>
+
+    <tr>
+        <td>Province*</td>
+        <td>City*</td>
+        <td>Barangay*</td>
+    </tr>
+    <tr>
+        <td><input type="text" name="province"></td>
+        <td><input type="text" name="city"></td>
+        <td><input type="text" name="barangay"></td>
+    </tr>
+
+    <tr>
+        <td>House No./Street*</td>
+        <td>Contact No.*</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td><input type="text" name="street"></td>
+        <td><input type="text" name="contact"></td>
+        <td></td>
+    </tr>
+
+    <tr>
+        <td colspan="3">Credentials Submitted</td>
+    </tr>
+    <tr>
+        <td colspan="3">
+            <input type="checkbox"> Form-138<br>
+            <input type="checkbox"> Form-137<br>
+            <input type="checkbox"> Birth Certificate<br>
+            <input type="checkbox"> Good Moral Certificate<br>
+            <input type="checkbox"> Certificate of Transfer<br>
+            <input type="checkbox"> Transcript of Records<br>
+            <input type="checkbox"> Summer Permit<br>
+            <input type="checkbox"> Picture<br>
+            <input type="checkbox"> PSA/NSO
+        </td>
+    </tr>
+
+    </table>
+
+    <br>
+    <input type="submit" value="Register">
+    <input type="reset" value="Clear">
+
+    </form>
+</div>
+
+</body>
+</html>
